@@ -183,7 +183,7 @@ test("library login tickets are member scoped, one use, and expire", async (t) =
   const issued = await f.req("/library/ticket", { method: "POST", token: aliceToken });
   assert.equal(issued.status, 200);
   const url = new URL(issued.data.url);
-  assert.equal(url.origin, "https://library.weiuou.top");
+  assert.equal(url.origin, "https://tongcraft.github.io");
   const ticket = new URLSearchParams(url.hash.slice(1)).get("ticket");
   assert.match(ticket, /^[A-Za-z0-9_-]{43}$/);
   const redeemed = await f.req("/library/redeem", { method: "POST", data: { ticket } });

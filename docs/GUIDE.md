@@ -61,7 +61,7 @@ Minecraft Java **26.2** 的游戏内投影协作模组与独立同步服务。�
 ```dotenv
 TONGCRAFT_ADMIN_UUID=你的正版Minecraft账号UUID
 SYNC_DOMAIN=sync.example.com
-TONGCRAFT_LIBRARY_URL=https://library.weiuou.top
+TONGCRAFT_LIBRARY_URL=https://tongcraft.github.io/
 ```
 
 域名 DNS 指向部署主机，开放 TCP 80 和 443，然后：
