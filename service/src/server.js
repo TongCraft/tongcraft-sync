@@ -42,7 +42,7 @@ async function mojangVerify(name, serverId) {
 export async function createService({
   dataDir,
   adminUuid,
-  libraryUrl = "https://tongcraft.github.io/",
+  libraryUrl = "https://tongcraft.github.io/schematics/",
   verifySession = mojangVerify,
   clock = Date.now,
   maxUpload = 32 * 1024 * 1024,
